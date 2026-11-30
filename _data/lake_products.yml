@@ -1,14 +1,25 @@
 clowp:
   title: CLOWP · China Lake Optical Water Properties
   summary: 720 lakes · February 2012–February 2025 · Monthly · 750 m
+  description: Monthly VIIRS maps show chlorophyll-a, suspended particulate matter, and Secchi disk depth. Use them to compare seasonal and spatial changes in lake water quality.
   doi: 10.57760/sciencedb.36106
   archive: ScienceDB
   paper: A long-term VIIRS-derived dataset of chlorophyll-a, suspended particulate matter, and water clarity for lakes in China (2012–2025)
   paper_doi: 10.1038/s41597-026-08669-z
   journal: Scientific Data, 2026
+clwc-375:
+  title: CLWC-375 · Lake water clarity across China
+  summary: 767 lakes · 2012–2025 · Monthly · 375 m
+  description: Monthly grids of Secchi disk depth (Zsd) from the VIIRS imagery band show how water clarity varies within and among lakes.
+  doi: 10.57760/sciencedb.31441
+  archive: ScienceDB
+  paper: "CLWC-375: A national-scale lake water clarity dataset for China derived from VIIRS 375-m observations (2012–2025)"
+  paper_doi: 10.5194/essd-2026-314
+  journal: Earth System Science Data Discussions, 2026 (preprint)
 viirs-chla:
   title: Annual chlorophyll-a in large Chinese lakes
   summary: China · 2012–2021 · Annual means · GeoTIFF
+  description: Annual GeoTIFF maps from Suomi-NPP VIIRS show mean chlorophyll-a concentrations in lakes larger than 50 km². Compare spatial patterns and year-to-year changes in phytoplankton biomass.
   doi: 10.5281/zenodo.7839675
   archive: Zenodo
   paper: A decade-long chlorophyll-a data record in lakes across China from VIIRS observations
@@ -17,6 +28,7 @@ viirs-chla:
 landsat-colour:
   title: Four decades of lake colour across China
   summary: China · 1984–2021 · Annual lake observations · CSV
+  description: Landsat records track changes in dominant wavelength, a measure of lake colour. The archive includes annual lake-level values, trend estimates, and lake locations.
   doi: 10.6084/m9.figshare.20729611.v5
   archive: Figshare
   paper: Shifts, Trends, and Drivers of Lake Color Across China Since the 1980s

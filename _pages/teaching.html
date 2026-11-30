@@ -10,7 +10,12 @@ redirect_from:
 ---
 
 <h2>Satellite products</h2>
-{% include lake-products.html %}
+{% include lake-products.html show_description=true %}
 <h2>Field observations</h2>
-<h3>GLORIA</h3>
-<p>A community collection of in situ hyperspectral observations for optical water-quality research. <a href="https://doi.org/10.1038/s41597-023-01973-y">Read the dataset description</a>.</p>
+<div class="lake-products lake-products--catalog">
+  <article>
+    <h3><a href="https://doi.org/10.1038/s41597-023-01973-y">GLORIA · Global in situ hyperspectral dataset</a></h3>
+    <p class="lake-product-summary">Inland and coastal waters · Field observations</p>
+    <p class="lake-product-description">Hyperspectral reflectance measurements paired with water-quality observations support the development and validation of optical retrieval algorithms.</p>
+  </article>
+</div>

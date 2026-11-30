@@ -16,7 +16,7 @@ Xu, J., Xue, K., Fang, C., Shen, M., **Cao, Z.** (corresponding author), & Duan,
 
 ### Discussion preprint
 
-Chen, T., **Cao, Z.** (co-corresponding author), Wang, M., Jiang, L., Shen, M., Liu, D., & Duan, H. [CLWC-375: A national-scale lake water clarity dataset for China derived from VIIRS 375-m observations (2012–2025)](https://doi.org/10.5194/essd-2026-314). *Earth System Science Data Discussions*.
+Chen, T., **Cao, Z.** (co-corresponding author), Wang, M., Jiang, L., Shen, M., Liu, D., & Duan, H. [CLWC-375: A national-scale lake water clarity dataset for China derived from VIIRS 375-m observations (2012–2025)](https://doi.org/10.5194/essd-2026-314). *Earth System Science Data Discussions*. [View CLWC-375 dataset](/datasets/clwc-375/)
 
 ## 2025
 

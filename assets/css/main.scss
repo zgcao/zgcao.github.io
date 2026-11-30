@@ -70,3 +70,8 @@
 .research-figure img { display: block; max-height: 27rem; width: auto; max-width: 100%; margin: 0 auto; }
 .research-figure > a { display: block; }
 .research-figure figcaption { display: block; margin-top: .7rem; }
+
+.lake-products--catalog { grid-template-columns: minmax(0, 1fr); }
+.lake-products--catalog article { padding: 1rem 1.25rem; }
+.lake-products--catalog .lake-product-summary { color: #34536e; }
+.lake-products--catalog .lake-product-description { margin-top: .5rem; font-size: 1rem; }

@@ -1,7 +1,12 @@
-<div class="lake-products">
+<div class="lake-products{% if include.show_description %} lake-products--catalog{% endif %}">
 {% for item in site.data.lake_products %}
   {% assign product = item[1] %}
-  <article><h3><a href="{{ site.baseurl }}/datasets/{{ item[0] }}/">{{ product.title }}</a></h3>
-  <p>{{ product.summary }}</p></article>
+  <article>
+    <h3><a href="{{ site.baseurl }}/datasets/{{ item[0] }}/">{{ product.title }}</a></h3>
+    <p class="lake-product-summary">{{ product.summary }}</p>
+    {% if include.show_description %}
+      <p class="lake-product-description">{{ product.description }}</p>
+    {% endif %}
+  </article>
 {% endfor %}
 </div>
