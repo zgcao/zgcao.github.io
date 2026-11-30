@@ -75,3 +75,10 @@
 .lake-products--catalog article { padding: 1rem 1.25rem; }
 .lake-products--catalog .lake-product-summary { color: #34536e; }
 .lake-products--catalog .lake-product-description { margin-top: .5rem; font-size: 1rem; }
+
+.research-maps { display: grid; gap: 1rem; margin: 1.5rem 0; }
+.research-maps .research-figure { margin: 0; padding: .75rem; }
+.research-maps img { width: 100%; height: auto; }
+@media (min-width: 64em) {
+  .research-maps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

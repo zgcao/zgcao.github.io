@@ -16,10 +16,22 @@ How accurately can satellites measure chlorophyll-a and suspended matter across 
 ## Tracking long-term lake change
 {: #lake-change}
 
-Where has lake colour changed over the Landsat record? The [lake-colour dataset](/datasets/landsat-colour/) provides lake-level observations for investigating multidecadal change. The [VIIRS chlorophyll-a maps](/datasets/viirs-chla/) support spatial comparisons within and across large lakes.
+We use long-term satellite records to map how suspended particulate matter, chlorophyll-a, and lake colour vary across China.
 
-
-<figure class="lake-figure research-figure"><a href="{{ site.baseurl }}/images/grl-lake-map.webp"><img src="{{ site.baseurl }}/images/grl-lake-map.webp" alt="Map of lake-colour trends across five Chinese lake zones and the trend distribution." loading="lazy"></a><figcaption>Landsat-derived trends in dominant wavelength across China, 1984–2021. From Fig. 1 of <a href="https://doi.org/10.1029/2023GL103225">Cao et al. (2023)</a> · <a href="/datasets/landsat-colour/">Dataset</a></figcaption></figure>
+<div class="research-maps">
+  <figure class="lake-figure research-figure">
+    <a href="{{ site.baseurl }}/images/modis-spm-trends.webp"><img src="{{ site.baseurl }}/images/modis-spm-trends.webp" alt="Map of MODIS-derived trends in suspended particulate matter concentrations in Chinese lakes." width="286" height="323" loading="lazy"></a>
+    <figcaption><strong>Suspended particulate matter (SPM)</strong><br>MODIS trends · 2002–2021<br><a href="https://doi.org/10.1016/j.rse.2023.113724">Paper</a> · <a href="https://niglas.cas.cn/xwdt_1_1/yjjz/202307/t20230731_6848323.html">Figure source</a></figcaption>
+  </figure>
+  <figure class="lake-figure research-figure">
+    <a href="{{ site.baseurl }}/images/viirs-chla-spatial.webp"><img src="{{ site.baseurl }}/images/viirs-chla-spatial.webp" alt="Map of mean VIIRS-derived chlorophyll-a in large Chinese lakes with a regional comparison." width="618" height="755" loading="lazy"></a>
+    <figcaption><strong>Chlorophyll-a (Chl-a)</strong><br>VIIRS mean concentrations · 2012–2021<br><a href="https://doi.org/10.1016/j.rse.2023.113953">Paper</a> · <a href="{{ site.baseurl }}/datasets/viirs-chla/">Dataset</a> · <a href="https://niglas.cas.cn/xwdt_1_1/yjjz/202607/t20260713_8246885.html">Figure source</a></figcaption>
+  </figure>
+  <figure class="lake-figure research-figure">
+    <a href="{{ site.baseurl }}/images/grl-lake-map.webp"><img src="{{ site.baseurl }}/images/grl-lake-map.webp" alt="Map of Landsat-derived dominant-wavelength trends in Chinese lakes." width="299" height="359" loading="lazy"></a>
+    <figcaption><strong>Lake colour</strong><br>Landsat dominant-wavelength trends · 1984–2021<br><a href="https://doi.org/10.1029/2023GL103225">Paper, Fig. 1</a> · <a href="{{ site.baseurl }}/datasets/landsat-colour/">Dataset</a></figcaption>
+  </figure>
+</div>
 
 ## Understanding lake responses to warming
 {: #warming}
