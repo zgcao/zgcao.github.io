@@ -6,6 +6,18 @@ author_profile: true
 ---
 (Please see the full list from my [Google Scholar](https://scholar.google.com/citations?user=ixbPOscAAAAJ&hl=en))
 
+## 2026
+
+Liu, M., Li, J., Wang, M., Xiu, X., Jiang, L., & **Cao, Z.** (corresponding author). [A long-term VIIRS-derived dataset of chlorophyll-a, suspended particulate matter, and water clarity for lakes in China (2012–2025)](https://doi.org/10.1038/s41597-026-08669-z). *Scientific Data*. [View CLOWP dataset](/datasets/clowp/)
+
+**Cao, Z.**, Lee, Z., Shen, M., Su, F., & Duan, H. [OCRT-Net: A neural network embedding ocean color radiative transfer theory for retrieving optical water constituents](https://doi.org/10.1016/j.infgeo.2026.100054). *Information Geography*, 2, 100054. [Model code](https://github.com/zgcao/OCRT-Net)
+
+Xu, J., Xue, K., Fang, C., Shen, M., **Cao, Z.** (corresponding author), & Duan, H. [Capabilities of PACE Ocean color Instrument (OCI) for phytoplankton pigments of inland lakes](https://doi.org/10.1016/j.jag.2026.105265). *International Journal of Applied Earth Observation and Geoinformation*, 149, 105265.
+
+### Discussion preprint
+
+Chen, T., **Cao, Z.** (co-corresponding author), Wang, M., Jiang, L., Shen, M., Liu, D., & Duan, H. [CLWC-375: A national-scale lake water clarity dataset for China derived from VIIRS 375-m observations (2012–2025)](https://doi.org/10.5194/essd-2026-314). *Earth System Science Data Discussions*.
+
 ## 2025
 
 Xu, J., **Cao, Z.***, Chen, P., & Duan, H. (2025). Assessment of land adjacency effect correction on deriving aquatic reflectance over river waters from Landsat-8/9 and Sentinel-2 imagery. Optics Express, 33(21). https://doi.org/10.1364/oe.572553

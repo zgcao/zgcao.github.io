@@ -1,3 +1,11 @@
+clowp:
+  title: CLOWP · China Lake Optical Water Properties
+  summary: 720 lakes · February 2012–February 2025 · Monthly · 750 m
+  doi: 10.57760/sciencedb.36106
+  archive: ScienceDB
+  paper: A long-term VIIRS-derived dataset of chlorophyll-a, suspended particulate matter, and water clarity for lakes in China (2012–2025)
+  paper_doi: 10.1038/s41597-026-08669-z
+  journal: Scientific Data, 2026
 viirs-chla:
   title: Annual chlorophyll-a in large Chinese lakes
   summary: China · 2012–2021 · Annual means · GeoTIFF

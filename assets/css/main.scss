@@ -46,3 +46,9 @@
 .lake-figure { display: block; margin: 1.5rem 0; }
 .lake-figure img { width: 100%; }
 .lake-figure figcaption { color: #405d64; }
+
+.lake-resources { display: grid; gap: 1.25rem; }
+.lake-resources .lake-products { grid-template-columns: 1fr; }
+@media (min-width: 56em) {
+  .lake-resources { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
