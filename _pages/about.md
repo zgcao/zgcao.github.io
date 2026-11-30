@@ -12,6 +12,8 @@ I study how lakes change over time at the Nanjing Institute of Geography and Lim
 
 [Explore datasets](/datasets/){: .btn .btn--primary} [Browse tools](#tools){: .btn} [View publications](/publications/){: .btn}
 
+**New dataset** · [CLWC-375 lake water clarity](/datasets/clwc-375/) · 767 Chinese lakes, monthly at 375 m.
+
 <figure class="grl-feature">
 <h2>Changing lake colour across China</h2>
 <div class="grl-panels">
