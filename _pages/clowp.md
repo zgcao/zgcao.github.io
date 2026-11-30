@@ -2,7 +2,8 @@
 layout: archive
 title: "CLOWP · China Lake Optical Water Properties"
 permalink: /datasets/clowp/
-author_profile: true
+author_profile: false
+wide: true
 product_id: clowp
 ---
 {% assign product = site.data.lake_products[page.product_id] %}

@@ -2,7 +2,8 @@
 layout: archive
 title: "Four decades of lake colour across China"
 permalink: /datasets/landsat-colour/
-author_profile: true
+author_profile: false
+wide: true
 product_id: landsat-colour
 ---
 

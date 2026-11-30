@@ -34,3 +34,12 @@ landsat-colour:
   paper: Shifts, Trends, and Drivers of Lake Color Across China Since the 1980s
   paper_doi: 10.1029/2023GL103225
   journal: Geophysical Research Letters, 2023
+lake-thermal-structure:
+  title: Global lake thermal structure
+  summary: Global lakes · Observed trends and 2021–2100 projections · CSV
+  description: Lake characteristics, observed trends in mixed-layer depth and metalimnion thickness, and future projections from random forest and FLake simulations.
+  doi: 10.6084/m9.figshare.26388904
+  archive: Figshare
+  paper: Climate warming and water clarity declining shoal the mixed layer in global lakes
+  paper_doi: 10.1016/j.scib.2025.08.011
+  journal: Science Bulletin, 2025

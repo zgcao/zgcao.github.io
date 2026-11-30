@@ -2,7 +2,8 @@
 layout: archive
 title: "Research"
 permalink: /research/
-author_profile: true
+author_profile: false
+wide: true
 ---
 
 ## Measuring lake water quality
@@ -39,6 +40,6 @@ We use long-term satellite records to map how suspended particulate matter, chlo
 How do warming and changes in water clarity affect the depth of the surface mixed layer? I study how water optics and thermal conditions interact, and how these changes affect the habitat available to aquatic organisms. [Read the global mixed-layer study](https://doi.org/10.1016/j.scib.2025.08.011).
 
 
-<figure class="lake-figure research-figure"><a href="{{ site.baseurl }}/images/global-lake-mixing.webp"><img src="{{ site.baseurl }}/images/global-lake-mixing.webp" alt="Two global maps showing regional trends in lake mixed-layer depth and mixed-layer temperature." loading="lazy"></a><figcaption>Observed trends in lake mixed-layer depth and temperature. <a href="https://doi.org/10.1016/j.scib.2025.08.011">Liu, Cao et al. (2025)</a> · <a href="https://www.cas.cn/syky/202509/t20250908_5081529.shtml">Figure source</a></figcaption></figure>
+<figure class="lake-figure research-figure"><a href="{{ site.baseurl }}/images/global-lake-mixing.webp"><img src="{{ site.baseurl }}/images/global-lake-mixing.webp" alt="Two global maps showing regional trends in lake mixed-layer depth and metalimnion thickness." loading="lazy"></a><figcaption>Observed trends in lake mixed-layer depth and metalimnion thickness. <a href="https://doi.org/10.1016/j.scib.2025.08.011">Liu, Cao et al. (2025)</a> · <a href="https://www.cas.cn/syky/202509/t20250908_5081529.shtml">Figure source</a> · <a href="/datasets/lake-thermal-structure/">Dataset and code</a></figcaption></figure>
 
 [Research projects and funding](/cv/#projects)

@@ -2,7 +2,8 @@
 layout: archive
 title: "Annual chlorophyll-a in large Chinese lakes"
 permalink: /datasets/viirs-chla/
-author_profile: true
+author_profile: false
+wide: true
 product_id: viirs-chla
 ---
 

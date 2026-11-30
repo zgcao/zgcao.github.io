@@ -1,8 +1,9 @@
 ---
 layout: archive
-title: ""
+title: "Curriculum vitae"
 permalink: /cv/
-author_profile: true
+author_profile: false
+wide: true
 redirect_from:
   - /resume
 ---
@@ -10,13 +11,13 @@ redirect_from:
 Education
 ======
 * Ph.D. in Cartography and Geographical Information System (2017-2020),
-  University of Chinese Academy of Sciences, Superviser: Ronghua Ma
+  University of Chinese Academy of Sciences, Supervisor: Ronghua Ma
   
 * Visiting scholar in Geography (2019-2020),
-  Earth Research Institute, UC Santa Barbara, Superviser: John M. Melack.
+  Earth Research Institute, UC Santa Barbara, Supervisor: John M. Melack.
   
 * M.S. in Cartography and Geographical Information System (2014-2017),
-  University of Chinese Academy of Sciences, Superviser: Hongtao Duan
+  University of Chinese Academy of Sciences, Supervisor: Hongtao Duan
 
 * B.S. in Geographical Information System(2010-2014),
   Anhui Normal University
@@ -25,7 +26,7 @@ Professional Employment
 ======
 * 2020-present:	Research scientist, Nanjing Institute of Geography and Limnology, CAS
 
-Research Interesets
+Research Interests
 ======
 * Aquatic Remote Sensing; Water Optics; Satellite validation; Lake color; Harmful algae
 

@@ -2,7 +2,8 @@
 layout: archive
 title: "CLWC-375 · Lake water clarity across China"
 permalink: /datasets/clwc-375/
-author_profile: true
+author_profile: false
+wide: true
 product_id: clwc-375
 ---
 {% assign product = site.data.lake_products[page.product_id] %}
