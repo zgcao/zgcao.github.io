@@ -1,12 +1,16 @@
 ---
 layout: archive
-title: ""
-permalink: /teaching/
+title: "Datasets"
+permalink: /datasets/
 author_profile: true
+redirect_from:
+  - /teaching/
+  - /teaching/2014-spring-teaching-1
+  - /teaching/2015-spring-teaching-1
 ---
 
-{% include base_path %}
-
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+<h2>Satellite products</h2>
+{% include lake-products.html %}
+<h2>Field observations</h2>
+<h3>GLORIA</h3>
+<p>A community collection of in situ hyperspectral observations for optical water-quality research. <a href="https://doi.org/10.1038/s41597-023-01973-y">Read the dataset description</a>.</p>
