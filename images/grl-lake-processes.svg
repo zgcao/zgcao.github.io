@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 358" font-family="Arial, sans-serif" fill="#173e4a">
+<title>Proposed pathways of lake colour change</title>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#327686"/></marker></defs>
+<rect width="360" height="172" rx="6" fill="#edf5f7"/>
+<text x="14" y="25" font-size="18" font-weight="bold">Western plateau lakes</text>
+<path d="M0 109L50 58L68 79L100 45L160 107L185 116L220 143L265 150L310 141L360 99V153H0Z" fill="#9baead"/>
+<path d="M29 79L50 58L68 79L79 67L100 45L123 71L107 64L100 69L90 61L69 87L53 72L43 81Z" fill="#fff"/>
+<path d="M168 111H346L310 141Q257 168 210 138Z" fill="#3b8bb0"/>
+<path d="M100 78Q128 96 176 108" fill="none" stroke="#327686" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="168" y="64" font-size="15">Rain and meltwater</text>
+<text x="168" y="85" font-size="15">can increase inflow.</text>
+<text x="14" y="166" font-size="14">Dilution can shift blue lakes toward deeper blue.</text>
+<rect y="180" width="360" height="178" rx="6" fill="#edf4ee"/>
+<text x="14" y="206" font-size="18" font-weight="bold">Eastern shallow lakes</text>
+<text x="14" y="232" font-size="14">Greener catchments</text><text x="204" y="232" font-size="14">Weaker winds</text>
+<path d="M0 278Q52 242 95 270L148 291Q236 314 306 293L360 277V319H0Z" fill="#99b59a"/>
+<path d="M18 270L29 246L40 270ZM36 266L47 240L59 266ZM53 267L63 246L75 267Z" fill="#427259"/>
+<path d="M111 281H344L306 293Q226 313 148 291Z" fill="#64adab"/>
+<path d="M83 268L126 279M242 294L246 282" fill="none" stroke="#327686" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="14" y="335" font-size="14">Less particle input and resuspension can shift</text>
+<text x="14" y="352" font-size="14">green-yellow lakes toward green-cyan.</text></svg>

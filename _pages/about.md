@@ -12,7 +12,14 @@ I study how lakes change over time at the Nanjing Institute of Geography and Lim
 
 [Explore datasets](/datasets/){: .btn .btn--primary} [Browse tools](#tools){: .btn} [View publications](/publications/){: .btn}
 
-<figure class="lake-figure"><img src="{{ site.baseurl }}/images/lake-colour-series.svg" alt="Annual dominant wavelength for lake LAKE_100, with gaps where observations are missing."><figcaption>Landsat lake colour, 1984–2021. Annual observations for one lake (LAKE_100) in the <a href="{{ site.baseurl }}/datasets/landsat-colour/">Figshare dataset</a>.</figcaption></figure>
+<figure class="grl-feature">
+<h2>Changing lake colour across China</h2>
+<div class="grl-panels">
+<div><h3>Landsat observations · 1984–2021</h3><a href="{{ site.baseurl }}/images/grl-lake-map.webp"><img src="{{ site.baseurl }}/images/grl-lake-map.webp" width="299" height="359" alt="Map of dominant-wavelength trends across five Chinese lake regions. Blue marks shifts to shorter wavelengths, red to longer wavelengths and grey marks non-significant trends."></a></div>
+<div><h3>Proposed regional mechanisms</h3><img src="{{ site.baseurl }}/images/grl-lake-processes.svg" width="360" height="358" alt="Western plateau lakes: wetter conditions and meltwater may increase inflow and dilute lake water. Eastern shallow lakes: greener watersheds may reduce particle inputs and weaker winds may reduce sediment resuspension."></div>
+</div>
+<figcaption>Of the 2,550 lakes examined, 68% shifted toward shorter dominant wavelengths. The same direction of colour change can reflect different processes in plateau and lowland lakes.<br>Map cropped from Fig. 1; mechanisms adapted from Fig. 4c of <a href="https://doi.org/10.1029/2023GL103225">Cao et al. (2023), <i>Geophysical Research Letters</i></a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC</a> · <a href="{{ site.baseurl }}/datasets/landsat-colour/">Explore the data</a></figcaption>
+</figure>
 
 ## Research
 

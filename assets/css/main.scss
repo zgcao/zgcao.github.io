@@ -52,3 +52,11 @@
 @media (min-width: 56em) {
   .lake-resources { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+.grl-feature { display: block; margin: 1.6rem 0; }
+.grl-panels { display: grid; gap: 1rem; }
+.grl-panels h3 { color: #24515d; font-size: .95rem; margin: 0 0 .6rem; }
+.grl-panels img { display: block; width: 100%; max-width: 24rem; height: auto; margin: auto; }
+.grl-feature figcaption { display: block; margin-top: .8rem; line-height: 1.5; color: #405d64; }
+@media (min-width: 54em) {
+  .grl-panels { grid-template-columns: 5fr 6fr; align-items: start; }
+}
