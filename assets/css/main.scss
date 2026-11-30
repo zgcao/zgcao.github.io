@@ -39,3 +39,10 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+.lake-products { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; }
+.lake-products article { border-top: 3px solid #287478; padding: .8rem 1rem; background: #eff6f5; }
+.lake-products h3 { margin: 0 0 .5rem; }
+.lake-products p { margin: 0; font-size: .85rem; }
+.lake-figure { display: block; margin: 1.5rem 0; }
+.lake-figure img { width: 100%; }
+.lake-figure figcaption { color: #405d64; }

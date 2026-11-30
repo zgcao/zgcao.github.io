@@ -1,0 +1,7 @@
+<div class="lake-products">
+{% for item in site.data.lake_products %}
+  {% assign product = item[1] %}
+  <article><h3><a href="{{ site.baseurl }}/datasets/{{ item[0] }}/">{{ product.title }}</a></h3>
+  <p>{{ product.summary }}</p></article>
+{% endfor %}
+</div>
