@@ -41,11 +41,11 @@ redirect_from:
   <article><h3><a href="https://github.com/zgcao/OCRT-Net">OCRT-Net</a></h3><p>A physics-guided model for retrieving optical water constituents.</p></article>
 </div>
 
-## Recent updates
+## News
+{: #news}
 
-- **2026** · [CLWC-375 lake water clarity](/datasets/clwc-375/) · Monthly maps at 375 m for 767 Chinese lakes
-- **2026** · [OCRT-Net paper](https://doi.org/10.1016/j.infgeo.2026.100054) · Information Geography
-- **2025** · [Global lake thermal structure data and code](/datasets/lake-thermal-structure/) · Science Bulletin
+{% include news-list.html limit=3 %}
+<p><a href="{{ '/news/' | relative_url }}">View all news</a></p>
 
 <details class="academic-resources" id="tools">
 <summary>Browse datasets and model code</summary>

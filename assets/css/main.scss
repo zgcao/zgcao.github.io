@@ -102,3 +102,12 @@
   .academic-hero { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
   .academic-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+.academic-news { list-style: none; margin: 0 0 1rem; padding: 0; }
+.academic-news li { display: grid; gap: .35rem .9rem; padding: .85rem 0; border-bottom: 1px solid #e1eaf2; }
+.academic-news time { color: #40556a; font-size: .85rem; }
+.academic-news-title { font-weight: 600; }
+.academic-news li p { margin: .22rem 0 0; }
+@media (min-width: 36em) {
+  .academic-news li { grid-template-columns: 6rem minmax(0, 1fr); }
+}

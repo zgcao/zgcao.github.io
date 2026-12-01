@@ -1,0 +1,13 @@
+{% assign news_items = site.data.news | sort: 'date' | reverse %}
+{% assign news_limit = include.limit | default: news_items.size %}
+<ul class="academic-news">
+{% for item in news_items limit: news_limit %}
+  <li>
+    <time datetime="{{ item.date }}">{{ item.date | append: '-01' | date: '%b %Y' }}</time>
+    <div>
+      <a class="academic-news-title" href="{% if item.url contains '://' %}{{ item.url }}{% else %}{{ item.url | relative_url }}{% endif %}">{{ item.title | escape }}</a>
+      <p>{{ item.summary | escape }}</p>
+    </div>
+  </li>
+{% endfor %}
+</ul>

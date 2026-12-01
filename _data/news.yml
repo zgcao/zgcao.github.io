@@ -1,0 +1,16 @@
+- date: "2026-11"
+  title: CLOWP data descriptor published in Scientific Data
+  summary: The dataset provides monthly maps of chlorophyll-a, suspended particulate matter and water clarity for 720 Chinese lakes.
+  url: /datasets/clowp/
+- date: "2026-07"
+  title: OCRT-Net paper published in Information Geography
+  summary: The model embeds radiative transfer into a neural network to retrieve optical water constituents.
+  url: https://doi.org/10.1016/j.infgeo.2026.100054
+- date: "2026-06"
+  title: CLWC-375 lake water clarity dataset and preprint
+  summary: The VIIRS record provides monthly Secchi disk depth maps at 375 m for 767 Chinese lakes from 2012 to 2025.
+  url: /datasets/clwc-375/
+- date: "2025-12"
+  title: Global lake thermal structure data and code
+  summary: The public archive accompanying our Science Bulletin study contains observed trends in lake stratification and model projections through 2100.
+  url: /datasets/lake-thermal-structure/
