@@ -1,0 +1,86 @@
+---
+layout: default
+title: CLOWP Explorer
+description: Browse monthly VIIRS maps of lake water quality in China.
+permalink: /clowp-explorer/
+author_profile: false
+---
+
+{% assign product = site.data.lake_products.clowp %}
+<link rel="stylesheet" href="{{ '/assets/clowp/leaflet/leaflet.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/clowp/explorer.css' | relative_url }}">
+
+<main class="clowp" aria-labelledby="clowp-title">
+  <header class="clowp-header">
+    <div>
+      <h1 id="clowp-title">CLOWP Explorer</h1>
+      <p>Monthly VIIRS observations of lake water quality in China</p>
+    </div>
+    <nav aria-label="CLOWP resources">
+      <a href="{{ '/datasets/clowp/' | relative_url }}">Dataset details</a>
+      <a href="https://doi.org/{{ product.doi }}">ScienceDB ↗</a>
+    </nav>
+  </header>
+
+  <div class="clowp-workspace">
+    <aside class="clowp-controls" aria-label="Map controls">
+      <div class="clowp-month-controls">
+        <label for="clowp-month">Month</label>
+        <div class="clowp-month-row">
+          <button type="button" id="clowp-prev" aria-label="Previous available month" disabled>‹</button>
+          <select id="clowp-month" disabled><option>Loading…</option></select>
+          <button type="button" id="clowp-next" aria-label="Next available month" disabled>›</button>
+        </div>
+        <input id="clowp-month-slider" type="range" aria-label="Browse available months" min="0" max="0" value="0" disabled>
+      </div>
+
+      <fieldset class="clowp-layers" id="clowp-layers">
+        <legend>Water quality layer</legend>
+      </fieldset>
+
+      <div class="clowp-map-controls">
+        <label for="clowp-location">Map location</label>
+        <select id="clowp-location">
+          <option value="china">China overview</option>
+          <option value="taihu">Lake Taihu</option>
+          <option value="qinghai">Lake Qinghai</option>
+          <option value="qiandao">Qiandao Lake</option>
+          <option value="chaohu">Lake Chaohu</option>
+          <option value="fuxian">Lake Fuxian</option>
+        </select>
+
+        <label for="clowp-basemap">Basemap</label>
+        <select id="clowp-basemap">
+          <option value="outline">Outline</option>
+          <option value="streets">Street map</option>
+          <option value="imagery">Satellite imagery</option>
+        </select>
+      </div>
+
+      <div class="clowp-opacity">
+        <label for="clowp-opacity">Layer opacity</label>
+        <output id="clowp-opacity-value" for="clowp-opacity">100%</output>
+        <input id="clowp-opacity" type="range" min="0" max="100" value="100">
+      </div>
+    </aside>
+
+    <section class="clowp-map-panel" aria-label="Monthly water quality map">
+      <div id="clowp-map" aria-label="Interactive map of China's lakes"></div>
+      <p id="clowp-status" class="clowp-status" role="status">Loading monthly maps…</p>
+      <div class="clowp-key" id="clowp-key" hidden>
+        <div class="clowp-key-heading">
+          <strong id="clowp-key-name"></strong>
+          <span id="clowp-key-unit"></span>
+        </div>
+        <div class="clowp-gradient" id="clowp-gradient" aria-hidden="true"></div>
+        <div class="clowp-ticks" id="clowp-ticks"></div>
+        <small>Linear scale · Missing pixels are transparent</small>
+      </div>
+    </section>
+  </div>
+  <p class="clowp-source">Source grids at 750 m · <a href="https://doi.org/{{ product.doi }}">Liu et al., Science Data Bank</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <noscript><p>JavaScript is required to display the interactive map.</p></noscript>
+</main>
+
+<script src="{{ '/assets/clowp/leaflet/leaflet.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/clowp/explorer.js' | relative_url }}" type="module"></script>

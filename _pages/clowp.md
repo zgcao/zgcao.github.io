@@ -11,6 +11,8 @@ product_id: clowp
 
 [View dataset on ScienceDB](https://doi.org/{{ product.doi }}){: .btn .btn--primary}
 
+[Open CLOWP Explorer]({{ "/clowp-explorer/" | relative_url }}){: .btn .btn--primary}
+
 ## What is included?
 
 Monthly VIIRS composites provide three measurements for lakes across China.
@@ -21,7 +23,7 @@ Monthly VIIRS composites provide three measurements for lakes across China.
 | Suspended particulate matter | mg/L | Concentration of particles suspended in the water |
 | Secchi disk depth | m | Water clarity expressed as a visibility depth |
 
-The 750 m grids support comparisons within a lake and across seasons. Clouds, ice and quality screening leave gaps in coverage. Mask missing values before calculating spatial or temporal averages. The archive describes the NetCDF and GeoTIFF files and their metadata.
+The 750 m grids support comparisons within a lake and across seasons. Clouds, ice and quality screening leave gaps in coverage. Mask missing values before calculating spatial or temporal averages. Download the monthly NetCDF files and metadata from ScienceDB.
 
 ## Data and paper
 
