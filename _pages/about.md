@@ -44,7 +44,7 @@ redirect_from:
 ## News
 {: #news}
 
-{% include news-list.html limit=3 %}
+{% include news-list.html limit=3 preview=true %}
 <p><a href="{{ '/news/' | relative_url }}">View all news</a></p>
 
 <details class="academic-resources" id="tools">

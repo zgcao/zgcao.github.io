@@ -2,11 +2,24 @@
 {% assign news_limit = include.limit | default: news_items.size %}
 <ul class="academic-news">
 {% for item in news_items limit: news_limit %}
-  <li>
-    <time datetime="{{ item.date }}">{{ item.date | append: '-01' | date: '%b %Y' }}</time>
+  <li{% unless include.preview %} id="{{ item.id }}"{% endunless %}>
+    <time datetime="{{ item.date }}">{% case item.date.size %}{% when 4 %}{{ item.date }}{% when 7 %}{{ item.date | append: '-01' | date: '%b %Y' }}{% else %}{{ item.date | date: '%d %b %Y' }}{% endcase %}</time>
     <div>
-      <a class="academic-news-title" href="{% if item.url contains '://' %}{{ item.url }}{% else %}{{ item.url | relative_url }}{% endif %}">{{ item.title | escape }}</a>
+      {% if include.preview %}
+        <a class="academic-news-title" href="{{ '/news/' | relative_url }}#{{ item.id }}">{{ item.title | escape }}</a>
+      {% else %}
+        <h2 class="academic-news-title">{{ item.title | escape }}</h2>
+      {% endif %}
       <p>{{ item.summary | escape }}</p>
+      {% unless include.preview %}
+        {% if item.paper or item.dataset %}
+          <p class="academic-news-resources">
+            {% if item.paper %}<a href="{{ item.paper }}">Read paper</a>{% endif %}
+            {% if item.paper and item.dataset %} · {% endif %}
+            {% if item.dataset %}<a href="{{ item.dataset | relative_url }}">View dataset</a>{% endif %}
+          </p>
+        {% endif %}
+      {% endunless %}
     </div>
   </li>
 {% endfor %}

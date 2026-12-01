@@ -1,16 +1,67 @@
-- date: "2026-11"
+- id: clowp
+  date: "2026-11"
   title: CLOWP data descriptor published in Scientific Data
   summary: The dataset provides monthly maps of chlorophyll-a, suspended particulate matter and water clarity for 720 Chinese lakes.
-  url: /datasets/clowp/
-- date: "2026-07"
+  paper: https://doi.org/10.1038/s41597-026-08669-z
+  dataset: /datasets/clowp/
+- id: ocrt-net
+  date: "2026-07"
   title: OCRT-Net paper published in Information Geography
   summary: The model embeds radiative transfer into a neural network to retrieve optical water constituents.
-  url: https://doi.org/10.1016/j.infgeo.2026.100054
-- date: "2026-06"
+  paper: https://doi.org/10.1016/j.infgeo.2026.100054
+- id: clwc-375
+  date: "2026-06"
   title: CLWC-375 lake water clarity dataset and preprint
   summary: The VIIRS record provides monthly Secchi disk depth maps at 375 m for 767 Chinese lakes from 2012 to 2025.
-  url: /datasets/clwc-375/
-- date: "2025-12"
+  paper: https://doi.org/10.5194/essd-2026-314
+  dataset: /datasets/clwc-375/
+- id: global-lake-thermal-structure
+  date: "2025-12"
   title: Global lake thermal structure data and code
   summary: The public archive accompanying our Science Bulletin study contains observed trends in lake stratification and model projections through 2100.
-  url: /datasets/lake-thermal-structure/
+  paper: https://doi.org/10.1016/j.scib.2025.08.011
+  dataset: /datasets/lake-thermal-structure/
+- id: viirs-chlorophyll-record
+  date: "2023-12-19"
+  title: A decade of VIIRS chlorophyll-a observations
+  summary: Our Remote Sensing of Environment paper on long-term chlorophyll-a records for large Chinese lakes is available online.
+  paper: https://doi.org/10.1016/j.rse.2023.113953
+  dataset: /datasets/viirs-chla/
+- id: modis-suspended-matter
+  date: "2023-07-21"
+  title: MODIS reveals a decline in suspended matter in Chinese lakes
+  summary: Our study used MODIS and field measurements to examine changes in suspended particulate matter since 2002.
+  paper: https://doi.org/10.1016/j.rse.2023.113724
+- id: landsat-retrieval-citations
+  date: "2023-07-19"
+  title: Citation milestone for our Landsat chlorophyll-a paper
+  summary: Our 2020 chlorophyll-a retrieval study was reported among the most-cited recent papers in Remote Sensing of Environment.
+  paper: https://doi.org/10.1016/j.rse.2020.111974
+- id: changing-lake-colour
+  date: "2023-04-26"
+  title: Four decades of lake colour change across China
+  summary: Our Geophysical Research Letters study used Landsat to track changes in the colour of 2,550 Chinese lakes.
+  paper: https://doi.org/10.1029/2023GL103225
+  dataset: /datasets/landsat-colour/
+- id: gloria-behind-the-paper
+  date: "2023-02-23"
+  title: Behind the GLORIA dataset
+  summary: A behind-the-paper post describes the challenges of assembling a global collection of in situ hyperspectral measurements for water-quality remote sensing.
+  paper: https://doi.org/10.1038/s41597-023-01973-y
+- id: modis-land-reflectance
+  date: "2022-08-12"
+  title: Evaluating MODIS land reflectance for aquatic remote sensing
+  summary: Our Earth-Science Reviews paper examines the use of MODIS land reflectance for monitoring inland and coastal waters.
+  paper: https://doi.org/10.1016/j.earscirev.2022.104154
+- id: cas-outstanding-dissertation
+  date: "2021"
+  title: Chinese Academy of Sciences Excellent PhD Dissertation Award
+  summary: My doctoral dissertation received the Chinese Academy of Sciences Excellent PhD Dissertation Award.
+- id: jiangsu-outstanding-young-scholar
+  date: "2021"
+  title: Outstanding Young Scholar Award
+  summary: I received the Outstanding Young Scholar Award from the Jiangsu Society for Geography.
+- id: cas-presidential-scholarship
+  date: "2020"
+  title: Chinese Academy of Sciences Presidential Scholarship
+  summary: I received the Special Prize of the Chinese Academy of Sciences Presidential Scholarship.

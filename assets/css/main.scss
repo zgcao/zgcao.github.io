@@ -119,3 +119,8 @@
 @media (min-width: 48em) {
   .academic-fieldwork-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+.academic-news h2.academic-news-title { margin: 0; font-size: 1rem; }
+.academic-news li[id] { scroll-margin-top: 1.25rem; }
+.academic-news li:target { background: #f1f7fd; }
+.academic-news .academic-news-resources { font-size: .9rem; }
