@@ -167,10 +167,13 @@ async function start() {
     maxZoom: 13,
     zoomSnap: 0.25,
     zoomAnimation: false,
-    scrollWheelZoom: false,
+    scrollWheelZoom: true,
   }).fitBounds(chinaBounds, { padding: [10, 10] });
   L.control.scale({ imperial: false }).addTo(map);
+  // Keep the geographic outline visible wherever an online tile is missing.
+  map.createPane('clowp-outline').style.zIndex = 190;
   const outline = L.geoJSON(null, {
+    pane: 'clowp-outline',
     interactive: false,
     attribution: 'Natural Earth',
     style: { color: '#4d6c89', weight: 0.8, fillColor: '#253d55', fillOpacity: 1 },
@@ -186,13 +189,15 @@ async function start() {
       { attribution: 'Esri, Maxar, Earthstar Geographics, and the GIS User Community', maxNativeZoom: 13 },
     ),
   };
-  let basemap = outline;
-  // Retain the offline outline beneath online tile layers.
-  $('basemap').addEventListener('change', ({ target }) => {
-    if (basemap !== outline) map.removeLayer(basemap);
-    basemap = basemaps[target.value];
-    if (basemap !== outline) basemap.addTo(map);
-  });
+  const basemapSelector = $('basemap');
+  let activeBasemap = outline;
+  function selectBasemap() {
+    if (activeBasemap !== outline) map.removeLayer(activeBasemap);
+    activeBasemap = basemaps[basemapSelector.value];
+    if (activeBasemap !== outline) activeBasemap.addTo(map);
+  }
+  basemapSelector.addEventListener('change', selectBasemap);
+  selectBasemap();
   $('location').addEventListener('change', ({ target }) => {
     if (target.value === 'china') {
       map.fitBounds(chinaBounds, { padding: [10, 10] });
