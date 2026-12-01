@@ -1,0 +1,38 @@
+{
+  "months": {
+    "2014-06": {
+      "grid": {
+        "dlat": -0.006737030816566521,
+        "dlon": 0.0067370317719033035,
+        "height": 3858,
+        "lat0": 49.49359893798828,
+        "lon0": 76.92678833007812,
+        "width": 8337
+      },
+      "layers": {
+        "Zsd": "2014-06-Zsd-26a0f0a429c8.bin.gz",
+        "chlorophyll": "2014-06-chlorophyll-5b5c4cc9e1b1.bin.gz",
+        "n_valid_obs": "2014-06-n_valid_obs-5584908bcd0c.bin.gz",
+        "spm": "2014-06-spm-3c48582866f1.bin.gz"
+      },
+      "sourceFile": "CLWOP_VIIRS_2014M06_monthly_v5.nc"
+    },
+    "2014-10": {
+      "grid": {
+        "dlat": -0.006737030816566521,
+        "dlon": 0.0067370317719033035,
+        "height": 3858,
+        "lat0": 49.49359893798828,
+        "lon0": 76.92678833007812,
+        "width": 8337
+      },
+      "layers": {
+        "Zsd": "2014-10-Zsd-9c44e4a2d89f.bin.gz",
+        "chlorophyll": "2014-10-chlorophyll-f0a8cbd52f81.bin.gz",
+        "n_valid_obs": "2014-10-n_valid_obs-525f306a28b2.bin.gz",
+        "spm": "2014-10-spm-db99286d2a0c.bin.gz"
+      },
+      "sourceFile": "CLWOP_VIIRS_2014M10_monthly_v5.nc"
+    }
+  }
+}

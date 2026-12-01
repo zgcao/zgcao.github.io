@@ -143,6 +143,7 @@ exclude:
   - node_modules
   - package.json
   - tmp
+  - tools/clowp
   - vendor
 keep_files:
   - .git

@@ -5,6 +5,8 @@ main:
   url: /research/
 - title: Datasets
   url: /datasets/
+- title: CLOWP Explorer
+  url: /clowp-explorer/
 - title: Publications
   url: /publications/
 - title: News
