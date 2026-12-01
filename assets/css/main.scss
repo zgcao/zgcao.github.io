@@ -111,3 +111,11 @@
 @media (min-width: 36em) {
   .academic-news li { grid-template-columns: 6rem minmax(0, 1fr); }
 }
+
+.academic-fieldwork-grid { display: grid; gap: 1.25rem; }
+.academic-fieldwork-grid figure { display: block; margin: 0; }
+.academic-fieldwork-grid img { display: block; width: 100%; height: auto; border-radius: .35rem; }
+.academic-fieldwork-grid figcaption { display: block; margin-top: .5rem; color: #40556a; font-size: .85rem; }
+@media (min-width: 48em) {
+  .academic-fieldwork-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

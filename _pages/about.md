@@ -61,3 +61,21 @@ redirect_from:
 </div></section>
 </div>
 </details>
+
+<section class="academic-fieldwork" aria-labelledby="fieldwork">
+  <h2 id="fieldwork">Fieldwork</h2>
+  <div class="academic-fieldwork-grid">
+    <figure>
+      <img src="{{ '/images/fieldwork-boat.webp' | relative_url }}" width="800" height="600" loading="lazy" alt="Researcher handling a floating measurement instrument aboard an inflatable boat">
+      <figcaption>Preparing an instrument for lake measurements</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/images/fieldwork-floating-instrument.webp' | relative_url }}" width="800" height="600" loading="lazy" alt="Measurement instrument supported by three floats on a lake">
+      <figcaption>Floating instrument deployed on the lake</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/images/fieldwork-sangmula-pass.webp' | relative_url }}" width="800" height="600" loading="lazy" alt="Researcher beside a vehicle below a mountain pass sign">
+      <figcaption>Sangmula Pass · 5,566 m above sea level</figcaption>
+    </figure>
+  </div>
+</section>
