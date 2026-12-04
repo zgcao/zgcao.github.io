@@ -6,14 +6,15 @@
     <time datetime="{{ item.date }}">{% case item.date.size %}{% when 4 %}{{ item.date }}{% when 7 %}{{ item.date | append: '-01' | date: '%b %Y' }}{% else %}{{ item.date | date: '%d %b %Y' }}{% endcase %}</time>
     <div>
       {% if include.preview %}
-        <a class="academic-news-title" href="{{ '/news/' | relative_url }}#{{ item.id }}">{{ item.title | escape }}</a>
+        <a class="academic-news-title" href="{% if item.url %}{{ item.url | relative_url }}{% else %}{{ '/news/' | relative_url }}#{{ item.id }}{% endif %}">{{ item.title | escape }}</a>
       {% else %}
         <h2 class="academic-news-title">{{ item.title | escape }}</h2>
       {% endif %}
       <p>{{ item.summary | escape }}</p>
       {% unless include.preview %}
-        {% if item.paper or item.dataset %}
+        {% if item.url or item.paper or item.dataset %}
           <p class="academic-news-resources">
+            {% if item.url %}<a href="{{ item.url | relative_url }}">Read story</a>{% if item.paper or item.dataset %} · {% endif %}{% endif %}
             {% if item.paper %}<a href="{{ item.paper }}">Read paper</a>{% endif %}
             {% if item.paper and item.dataset %} · {% endif %}
             {% if item.dataset %}<a href="{{ item.dataset | relative_url }}">View dataset</a>{% endif %}
