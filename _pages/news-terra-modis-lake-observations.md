@@ -29,4 +29,24 @@ VIIRS provides frequent, wide-swath observations. Sentinel-3 OLCI adds 300 m obs
 
 The MODIS archive gives us a rare view of how lakes have changed over more than two decades. The work of the post-MODIS era is to carry that record forward without letting a change in the instrument look like a change in the lake.
 
+*(This news article was drafted and organized with AI assistance and is for general reference only. For scientific details and mission status, please consult the original publications and official sources below.)*
+
+### References
+
+**Research papers and data**
+
+1. Cao, Z., et al. (2018). [Using VIIRS/NPP and MODIS/Aqua data to provide a continuous record of suspended particulate matter in a highly turbid inland lake](https://doi.org/10.1016/j.jag.2017.09.012). *International Journal of Applied Earth Observation and Geoinformation*.
+2. Cao, Z., et al. (2022). [Evaluating and optimizing VIIRS retrievals of chlorophyll-a and suspended particulate matter in turbid lakes using a machine learning approach](https://doi.org/10.1109/TGRS.2022.3220529). *IEEE Transactions on Geoscience and Remote Sensing*.
+3. Xue, K., et al. (2022). [Monitoring fractional floating algae cover over eutrophic lakes using multisensor satellite images: MODIS, VIIRS, GOCI, and OLCI](https://doi.org/10.1109/TGRS.2022.3224221). *IEEE Transactions on Geoscience and Remote Sensing*.
+4. Cao, Z., et al. (2024). [A decade-long chlorophyll-a data record in lakes across China from VIIRS observations](https://doi.org/10.1016/j.rse.2023.113953). *Remote Sensing of Environment*.
+5. Cao, Z., et al. (2025). [Seamless observations of chlorophyll-a from OLCI and VIIRS measurements in inland lakes](https://doi.org/10.1016/j.watres.2024.122825). *Water Research*.
+6. Liu, M., et al. (2026). [A long-term VIIRS-derived dataset of chlorophyll-a, suspended particulate matter, and water clarity for lakes in China (2012–2025)](https://doi.org/10.1038/s41597-026-08669-z). *Scientific Data*. [CLOWP data archive](https://doi.org/10.57760/sciencedb.38119).
+7. Chen, T., et al. (2026). [CLWC-375: A national-scale lake water clarity dataset for China derived from VIIRS 375-m observations (2012–2025)](https://doi.org/10.5194/essd-2026-314). *Earth System Science Data Discussions* (preprint).
+
+**Official mission sources**
+
+- NASA: [Terra end-of-science announcement](https://science.nasa.gov/blogs/science-news/2026/11/17/nasas-terra-mission-to-end/) and [Aqua mission status](https://science.nasa.gov/mission/aqua/).
+- NOAA: [End of Suomi NPP data delivery and the NOAA-20/NOAA-21 transition](https://www.nesdis.noaa.gov/news/update-4-cessation-of-suomi-national-polar-orbiting-partnership-s-npp-data-users-november-02-2026-1540-utc-and-decommissioning-issued-november-2-2026-1800-utc).
+- ESA: [Sentinel-3C first views and OLCI observations](https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-3/sentinel-3c-returns-its-first-views-of-earth).
+
 [Explore CLOWP]({{ '/clowp-explorer/' | relative_url }}) · [Browse our lake datasets]({{ '/datasets/' | relative_url }}) · [Back to News]({{ '/news/' | relative_url }})
