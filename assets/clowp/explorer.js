@@ -176,7 +176,7 @@ async function start() {
     pane: 'clowp-outline',
     interactive: false,
     attribution: 'Natural Earth',
-    style: { color: '#4d6c89', weight: 0.8, fillColor: '#253d55', fillOpacity: 1 },
+    style: { color: '#a5b8c3', weight: 0.8, fillColor: '#f4f3ed', fillOpacity: 1 },
   }).addTo(map);
   const basemaps = {
     outline,
