@@ -7,8 +7,8 @@
   dataset: /datasets/clwc-375/
 - id: terra-modis-lake-observations
   date: "2026-12-04"
-  title: "After Terra: Watching Lakes in the Post-MODIS Era"
-  summary: From a pair of satellite views of Lake Hongze to lake records across China, our work shows why overlapping observations matter as the MODIS era draws to a close.
+  title: "A decade of VIIRS lake water colour research: towards continuous observations in the post-MODIS era"
+  summary: From Lake Hongze to nationwide open datasets, ten years of research trace the advances in water quality retrieval, cross-sensor continuity, and native 375 m observations.
   url: /news/terra-modis-lake-observations/
 - id: clowp
   date: "2026-11"
