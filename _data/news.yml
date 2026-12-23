@@ -1,3 +1,9 @@
+- id: clwc-375-publication
+  date: "2026-12-22"
+  title: CLWC-375 published in Earth System Science Data
+  summary: Our new lake water clarity dataset uses native 375 m VIIRS observations from Suomi-NPP to map monthly Secchi disk depth in 767 Chinese lakes from February 2012 to February 2025.
+  paper: https://doi.org/10.5194/essd-18-9785-2026
+  dataset: /datasets/clwc-375/
 - id: terra-modis-lake-observations
   date: "2026-12-04"
   title: "After Terra: Watching Lakes in the Post-MODIS Era"
